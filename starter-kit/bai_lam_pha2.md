@@ -3,7 +3,7 @@
 - **Mã đề:** 06
 - **Họ tên:Vo Chi Duc**
 - **Lớp:CNTT6**
-- **Link repository:**
+- **Link repository: https://github.com/ChiDucVo/HCM-K25-CNTT6_CSDL-GT_H01 **
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 

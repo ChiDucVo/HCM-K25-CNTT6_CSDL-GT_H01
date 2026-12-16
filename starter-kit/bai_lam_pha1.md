@@ -3,7 +3,7 @@
 - **Mã đề:** 06
 - **Họ tên:Vo Chi DUc **
 - **Lớp:CNTT6 **
-- **Link repository:**
+- **Link repository:https://github.com/ChiDucVo/HCM-K25-CNTT6_CSDL-GT_H01**
 - **Hệ điều hành (Windows/macOS):**
 - **Phiên bản Python (gõ `python --version`):**
 
